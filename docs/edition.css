@@ -158,3 +158,5 @@ body.reverse #start .credits{display:none}
 .credits .openFan .fan img{opacity:1;transform:translateX(calc((var(--i) - 2)*36%)) translateY(calc(var(--y)*5%)) rotate(calc((var(--i) - 2)*12deg))}
 .credits .openFan .print>img{opacity:0}
 @media(prefers-reduced-motion:reduce){.credits .fan img{transition:none}}
+
+#home #shot{display:block!important;visibility:visible!important;opacity:1!important;z-index:1!important;background-color:transparent!important}#home .cover-image{display:block!important;visibility:visible!important;opacity:1!important;z-index:2!important}#home:after{z-index:0!important;pointer-events:none}
