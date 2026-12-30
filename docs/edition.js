@@ -16,7 +16,7 @@ function jump(selector){const target=$(selector);target.closest('main').scrollTo
 all('[data-jump]').forEach(a=>a.onclick=()=>addEventListener('hashchange',()=>jump(a.dataset.jump),{once:true}));
 $('.jump[data-to]').onclick=()=>jump('#archive');
 if(!reduce){
- const art=[['p27','p28','p26','p29','p32','p30'],[],['0_0','1_2','6_1','3_2','7_3','5_1']];
+ const art=[['p27','p28','p26','p29','p32','p30'],[],['0_0','1_2','6_1','3_2','7_3','5_1','4_0','0_4','2_2','2_5','5_1','6_1']];
  let x=0,y=0,last=0,num=0;
  zones.forEach((zone,i)=>zone.addEventListener('pointermove',e=>{
   if(i===1||e.pointerType!=='mouse'||performance.now()-last<95||Math.hypot(e.clientX-x,e.clientY-y)<72)return;
@@ -146,25 +146,3 @@ fork.onpointerleave=()=>spread(pinned);
 fork.onclick=()=>spread(pinned=!pinned);
 const lou=secret(5,'Me Before You · Open the letter');
 lou.textContent='Me Before You';lou.onclick=()=>$('#note').showModal();
-
-// Homepage motion trail
-if(!reduce){
- const trailSources=['trail01.jpg','trail02.jpg','trail03.jpg','trail04.jpg','trail05.jpg','trail06.jpg','trail07.jpg','trail08.jpg','trail09.jpg','trail10.jpg','trail11.jpg','trail12.jpg'];
- let trailIndex=0,lastTrail=0,lastTrailX=-999,lastTrailY=-999;
- home.addEventListener('pointermove',event=>{
-  if(event.pointerType!=='mouse'||document.body.dataset.page!=='home'||document.body.classList.contains('reverse'))return;
-  const now=performance.now(),distance=Math.hypot(event.clientX-lastTrailX,event.clientY-lastTrailY);
-  if(now-lastTrail<80||distance<48)return;
-  lastTrail=now;lastTrailX=event.clientX;lastTrailY=event.clientY;
-  const rect=home.getBoundingClientRect(),image=new Image();
-  image.className='trail still';image.alt='';image.src=trailSources[trailIndex++%trailSources.length];
-  image.style.left=(event.clientX-rect.left)+'px';image.style.top=(event.clientY-rect.top)+'px';home.append(image);
-  const rotation=(Math.random()-.5)*22;
-  const animation=image.animate([
-   {transform:'translate(-50%,-50%) scale(.65) rotate(0deg)',opacity:0},
-   {transform:'translate(-50%,-50%) scale(1) rotate('+rotation+'deg)',opacity:.95,offset:.22},
-   {transform:'translate(-50%,-50%) scale(.9) rotate('+rotation+'deg)',opacity:0}
-  ],{duration:900,easing:'cubic-bezier(.2,.8,.2,1)'});
-  animation.onfinish=()=>image.remove();
- });
-}
