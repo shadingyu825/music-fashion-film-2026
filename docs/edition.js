@@ -16,7 +16,7 @@ function jump(selector){const target=$(selector);target.closest('main').scrollTo
 all('[data-jump]').forEach(a=>a.onclick=()=>addEventListener('hashchange',()=>jump(a.dataset.jump),{once:true}));
 $('.jump[data-to]').onclick=()=>jump('#archive');
 if(!reduce){
- const art=[['p27','p28','p26','p29','p32','p30'],[],['0_0','1_2','6_1','3_2','7_3','5_1','4_0','0_4','2_2','2_5','5_1','6_1']];
+ const art=[['p27','p28','p26','p29','p32','p30'],[],['0_0','1_2','6_1','3_2','7_3','5_1']];
  let x=0,y=0,last=0,num=0;
  zones.forEach((zone,i)=>zone.addEventListener('pointermove',e=>{
   if(i===1||e.pointerType!=='mouse'||performance.now()-last<95||Math.hypot(e.clientX-x,e.clientY-y)<72)return;
