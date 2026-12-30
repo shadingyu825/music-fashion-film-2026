@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Music Fashion Film — 2026</title>
+<link rel="preload" as="image" href="cover.webp">
+<style>
+*{box-sizing:border-box}html{--paper:#f6f5ef;--lime:#8ace00;--ease:cubic-bezier(.2,.84,.2,1);--rim:clamp(7px,1.05vw,23px);background:var(--paper);font:16px Arial,Helvetica,sans-serif;color:#080808}body,h1,h2,p{margin:0}body{overflow:hidden}button,a{color:inherit;background:none;border:none;padding:0;font:inherit;cursor:pointer;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #fe4a21;outline-offset:2px}button{touch-action:manipulation}img{display:block;width:100%}main{position:fixed;inset:0;background:var(--paper);overflow:auto;overscroll-behavior:contain;scrollbar-width:none;scroll-behavior:auto}main::-webkit-scrollbar{display:none}[hidden]{display:none!important}
+#home{inset:var(--rim);overflow:hidden;background:#eee}#shot{position:absolute;inset:-1.5%;background:url(cover.webp) 50% 20% /cover;will-change:transform;animation:open 1.35s var(--ease)}@keyframes open{from{scale:1.09;filter:blur(8px)}to{scale:1;filter:none}}
+header{position:fixed;inset:0 0 auto;z-index:6;display:flex;align-items:center;justify-content:space-between;background:var(--paper);padding:0 3vw;height:70px;transition:background .45s, color .4s}nav{display:flex;justify-content:space-between;align-items:center;width:min(48vw,550px)}nav a{font: bold clamp(18px,2.15vw,33px)/1 "Times New Roman",serif;letter-spacing:-.045em;position:relative;transition:color .3s,transform .45s var(--ease)}nav a:hover{transform:translateY(-3px)}nav a[aria-current]{text-decoration:underline;text-underline-offset:.14em;text-decoration-thickness:2px}body[data-page=home] header{background:none;inset:calc(var(--rim) + 2vw) calc(var(--rim) + 3vw) auto;padding:0;height:auto}
+body[data-page=home] nav{width:100%;align-items:start}body[data-page=home] nav a{font-size:8.25vw;line-height:1;letter-spacing:-.036em;animation:rise .9s var(--ease) backwards}body[data-page=home] nav a:nth-child(2){animation-delay:.07s}body[data-page=home] nav a:last-child{animation-delay:.14s}body[data-page=home] nav a:hover{color:var(--lime);text-shadow:0 1px 15px #0003}body[data-page=home] #back{display:none}
+#back,.sound,.meta,.caps,.tabs,.index,footer{font: bold 13px/1.3 "Courier New",monospace;letter-spacing:-.025em;text-transform:uppercase}#back{font: bold 26px/1 Arial;letter-spacing:-.07em}#back:hover{transform:rotate(-6deg)}.sound{display:flex;align-items:center;gap:10px;min-height:42px}.bars{height:20px;display:flex;align-items:center;gap:3px}.bars i{background:currentColor;width:2px;height:33%}.bars i:nth-child(2n){height:68%}.bars i:nth-child(3){height:100%}.playing i{animation:beat .54s infinite alternate ease-in-out}.playing i:nth-child(2n){animation-delay:-.33s}.playing i:nth-child(3n){animation-delay:-.18s}@keyframes beat{to{height:15%}from{height:95%}}
+body[data-page=home] .sound{position:fixed;bottom:calc(3.8% + var(--rim));right:4.1vw;color:white;text-shadow:0 1px 5px black;filter:drop-shadow(0 1px 4px #0009);font-size:15px}body[data-page=home] .sound:hover{color:var(--lime)}
+.sticker{display:block;position:absolute;bottom:6%;left:4%;background:var(--lime);color:black;transform:rotate(-9deg);padding:.7em .88em .85em;font-size:clamp(11px,1.14vw,24px);transition:transform .55s var(--ease);box-shadow:1px 3px 6px #0003;animation:rise 1.2s var(--ease)}.sticker:hover{transform:rotate(0) scale(1.06)}.sticker strong{display:block;font:bold 5.5em/.9 Arial;letter-spacing:-.06em;padding-right:.08em}.sticker small{display:flex;justify-content:space-between;font:bold 1em/1.65 Arial;letter-spacing:-.04em}.barcode{height:1.9em;background:repeating-linear-gradient(90deg,#000 0 1px,transparent 1px 3px,#000 3px 6px,transparent 6px 7px,#000 7px 9px,transparent 9px 12px,#000 12px 13px,transparent 13px 15px,#000 15px 19px,transparent 19px 21px)}
+@keyframes rise{from{opacity:0;translate:0 25px}to{opacity:1;translate:0 0}}
+body[data-page=fashion],#fashion,body[data-page=fashion] header{background:var(--lime)}#fashion{display:grid;place-items:center;font:26vmin Arial;letter-spacing:-.05em}#fashion span{transform:scaleX(.72);filter:blur(.012em)}
+body[data-page=film] header,#film{background:#0c0c0c;color:var(--paper)}#film,#music{padding-top:70px}section{padding:5vw 4vw}h1,h2{font:normal clamp(58px,9vw,165px)/.89 "Times New Roman",serif;letter-spacing:-.049em}h2{font-size:clamp(50px,7vw,120px)}.meta{display:flex;align-items:center;justify-content:space-between;gap:12px}.intro{min-height:calc(100svh - 70px);display:grid;grid-template-columns:52% 48%;align-items:center;padding-top:3vw}.intro h1{font: bold 13.1vw/.9 Arial;letter-spacing:-.06em;margin:26px 0 12px -.045em}.intro p{font:italic 5.2vw/1 "Times New Roman";letter-spacing:-.058em}.fact{margin-top:4vw;font-size:clamp(21px,2.3vw,42px);letter-spacing:-.05em;line-height:1.12}.record{position:relative;isolation:isolate;display:block;width:77%;margin-left:1%;transform:rotate(5deg);transition:transform .7s var(--ease)}.record:hover{transform:rotate(0deg)}.record img{box-shadow:0 18px 28px #0003}.record:after{content:"";position:absolute;inset:1%;z-index:-1;border-radius:50%;background:radial-gradient(circle,#eee 1%,black 1.2% 2%,var(--lime) 2% 18%,transparent 18.2%),repeating-radial-gradient(circle,#0004 0 1px,transparent 1px 3px),conic-gradient(#080808,#444,#0a0a0a,#181818,#030303,#555,#060606,#191919,#080808);translate:29% 0;animation:spin 9s linear infinite;animation-play-state:paused;transition:translate .7s var(--ease)}.record:hover:after{translate:36% 0}body:has(.playing) .record:after{animation-play-state:running}@keyframes spin{to{rotate:360deg}}.recordBox .meta{margin-top:3.7vw}.artist{background:#111;color:white;display:grid;grid-template-columns:1fr 1.4fr;align-items:center;gap:6vw}.artist h2{font-size:11vw;margin:2vw 0}.artist .fact{margin:2vw 0}.months{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;margin:26px 0 14px}.months div{font:13px monospace;padding:12px 0;text-align:center;background:var(--lime);color:black}.months .t{background:#ecd0db}.months .l{background:#9eaef6}.legend{font-size:14px;display:flex;flex-wrap:wrap;gap:15px}.legend span:before{content:'●';margin-right:6px;color:var(--lime)}.legend span:nth-child(2):before{color:#ecd0db}.legend span:last-child:before{color:#9eaef6}
+.tabs{display:flex;gap:18px;align-items:center}.tabs button{padding:9px 0;text-transform:uppercase;border-bottom:2px solid transparent}.tabs .active{border-color:currentColor}.listrow{display:grid;grid-template-columns:6% 60px 1fr 24% 10%;gap:1%;align-items:center;border-top:1px solid #0004;padding:10px 1%;transition:background .28s}.listrow:hover{background:var(--lime)}.listrow img{width:54px;height:54px;object-fit:cover}.listrow strong{font-size:clamp(18px,2.1vw,36px);letter-spacing:-.045em;line-height:1.04}.listrow :last-child{text-align:right}.chartHeader{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.season{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;background:#111;padding:3px 0}.season div{padding:3vw 2vw 5vw;background:#82e5d2}.season div:nth-child(2){background:pink}.season div:nth-child(3){background:#fea442}.season div:last-child{background:#9ebaff}.season strong{display:block;margin:45px 0 10px;font-size:clamp(22px,3.1vw,62px);line-height:.93;letter-spacing:-.06em}.feature{display:grid;grid-template-columns:1fr 1fr;gap:5vw;background:#540906;color:#f8ebe1;align-items:center}.feature img{width:76%;margin:auto;transform:rotate(-7deg);box-shadow:0 12px 28px #0006}.feature h2{margin:3vw 0}.feature p{font-size:22px;line-height:1.35;letter-spacing:-.035em}.feature a{display:inline-block;border-bottom:1px solid;padding-bottom:5px;margin-top:38px}
+footer{padding:30px 4vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{text-decoration:underline}
+#film section{padding-top:3vw}.wall{display:grid;grid-template-columns:repeat(5,1fr);gap:2.5vw 1vw;margin-top:34px}.poster{text-align:left;align-self:start}.poster figure{margin:0;aspect-ratio:2/3;position:relative;overflow:hidden;background:#222}.poster img{height:100%;object-fit:cover;transition:transform .7s var(--ease)}.poster:hover img{transform:scale(1.075)}.poster:hover{color:var(--lime)}.poster span{font-size:clamp(15px,1.3vw,26px);letter-spacing:-.035em;display:block;margin-top:10px}.poster b{position:absolute;top:5%;right:5%;padding:7px 10px;background:var(--lime);color:#000;transform:rotate(7deg);font-size:19px}.poster.line{grid-column:1/-1;border-top:1px solid #fff5;display:flex;align-items:center;gap:18px;padding:10px 0}.line figure{width:52px;flex-shrink:0}.line span{font-size:clamp(20px,3vw,52px);margin:0}.line em{margin-left:auto}.line b{display:none}.wall:has(.line){row-gap:0}
+dialog{background:#101010;color:white;border:0;padding:20px;margin:auto;width:min(90vw,470px)}dialog::backdrop{background:#000c;backdrop-filter:blur(10px)}dialog img{object-fit:contain;height:55svh;margin:16px 0}dialog h2{font-size:clamp(26px,4vh,54px);letter-spacing:-.04em;line-height:1;margin:10px 0 20px}dialog button{font-size:15px;padding:7px}dialog button:hover{color:var(--lime)}
+@media(max-aspect-ratio:1/1){#shot{background-size:100% 100%;background-position:center;height:104vw;top:50%;translate:0 -50%}#home{background:#eae9e4}body[data-page=home] header{top:calc(50% - 48vw)}body[data-page=home] .sound{color:black;text-shadow:none;filter:none;bottom:4%}.sticker{bottom:5%}}
+@media(max-width:760px){header{height:60px;padding:0 3%}#back{font-size:19px}nav{width:66%}nav a{font-size:4.35vw}body:not([data-page=home]) .sound span{display:none}.sound{padding:0 4px}.bars{gap:2px}#music,#film{padding-top:60px}section,#film section{padding:46px 5vw}.intro{grid-template-columns:1fr;gap:45px;min-height:0;padding-top:30px}.intro h1{font-size:25vw;margin-top:15px}.intro p{font-size:10vw}.record{width:71%;margin-left:4%}.recordBox .meta{margin-top:35px}.artist{grid-template-columns:1fr;gap:30px}.artist img{width:65%;margin:auto}.artist h2{font-size:19vw;margin:20px 0}.chartHeader{display:block;margin-bottom:20px}.tabs{margin-top:15px}.listrow{grid-template-columns:7% 42px 1fr 13%;gap:0 2%}.listrow img{width:40px;height:40px;grid-row:1/3;grid-column:2}.listrow strong{grid-column:3;grid-row:1}.listrow small{grid-column:3;grid-row:2;margin-top:4px}.listrow :last-child{grid-row:1/3;grid-column:4}.listrow :first-child{grid-row:1/3}.season{grid-template-columns:1fr 1fr}.season div{padding:25px 12px}.season strong{font-size:25px}.feature{grid-template-columns:1fr;gap:28px}.feature h2{margin:20px 0}.feature img{width:70%;margin:20px auto}.wall{grid-template-columns:repeat(2,1fr);gap:24px 10px}.meta{font-size:12px}.wall .poster:first-child:not(.line){grid-column:1/-1}.wall .poster:first-child:not(.line) figure{aspect-ratio:4/4.7}.wall .poster:first-child:not(.line) img{object-position:top}}
+@media(prefers-reduced-motion:reduce){*,:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(min-aspect-ratio:1/1){#shot:after{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff48,transparent 23%)}}@media(max-aspect-ratio:4/5){body[data-page=home] header{top:calc(50% - 46vw)}.sticker{bottom:calc(50% - 56vw);left:7%}body[data-page=home] .sound{bottom:calc(50% - 67vw)}}@media(max-aspect-ratio:2/3){body[data-page=home] .sound{bottom:6%}.sticker{bottom:calc(50% - 60vw)}}@media(max-width:760px){.intro h1{letter-spacing:-.055em}.wall .poster:first-child:not(.line) figure{aspect-ratio:2/3}}
+
+/* Album sleeve */
+html{--w:min(calc(100vw - 2 * var(--rim)),151svh);--edge:calc((100vw - var(--w))/2)}
+#home{left:var(--edge);right:var(--edge);background:var(--paper)}
+body[data-page=home] header{left:calc(var(--edge) + var(--w)*.045);right:calc(var(--edge) + var(--w)*.045)}
+body[data-page=home] nav a{font-size:calc(var(--w)*.071);letter-spacing:-.035em}
+body[data-page=home] nav{display:grid;grid-template-columns:1fr 1.3fr 1fr;text-align:center}
+body[data-page=home] .sound{right:calc(var(--edge) + 3%);font-size:14px}
+.sticker{font-size:clamp(10px,1.55svh,19px);z-index:2}
+#shot{background-position:50% 24%}
+#zones{position:absolute;inset:20% 0 12%;display:grid;grid-template-columns:36% 28% 36%}
+#zones a{position:relative;display:flex;justify-content:center;align-items:center}
+#zones span{font:bold clamp(12px,1.55svh,18px)/1.1 'Courier New',monospace;color:#111;background:var(--lime);padding:.55em .8em;white-space:nowrap;transform:translateY(3vh) rotate(0deg) scale(.95);opacity:0;transition:all .4s var(--ease);pointer-events:none;box-shadow:1px 2px 5px #0002}
+
+#zones a:nth-child(2) span{margin-top:-14vh}
+#zones a:is(:hover,:focus-visible,.hot) span{opacity:1;transform:translateY(0) rotate(-5deg)}
+#zones a:nth-child(2):is(:hover,:focus-visible,.hot) span{transform:rotate(6deg)}
+body[data-page=home] nav a.hot{color:var(--lime)}
+#fit{position:absolute;left:50%;translate:-50% 0;bottom:4%;display:flex;align-items:center;gap:9px;background:#f7f6efed;padding:10px 14px;font:bold 13px monospace;transition:background .25s;z-index:2}
+#fit:hover{background:var(--lime)}
+.rail{display:none}
+@media(min-aspect-ratio:17/10){
+.rail{display:flex;position:fixed;top:var(--rim);bottom:var(--rim);width:var(--edge);writing-mode:vertical-rl;justify-content:center;align-items:center;font:13px monospace;letter-spacing:.09em;pointer-events:none}
+.rail.left{left:0;rotate:180deg}.rail.right{right:0}}
+@media(min-aspect-ratio:1/1){
+#home{transition:left .68s var(--ease),right .68s var(--ease)}
+body[data-page=home] header{top:calc(var(--rim) + 2svh);transition:left .68s var(--ease),right .68s var(--ease)}
+body[data-page=home] nav a{transition:font-size .68s var(--ease),color .25s}
+body[data-page=home] .sound{transition:right .68s var(--ease)}
+body[data-page=home].full{--w:calc(100svh - 2 * var(--rim));--edge:calc((100vw - var(--w))/2)}
+.full #shot{inset:0;transform:none!important;animation:none}
+.full .sticker{font-size:clamp(9px,1.2svh,16px)}
+.full #zones{top:27%}
+.full #fit{font-size:12px}
+}
+@media(max-aspect-ratio:1/1){
+#fit,.rail{display:none}
+#shot{inset:50% 0 auto;translate:0 -50%;height:var(--w)}
+body[data-page=home] header{top:calc(50% - var(--w)*.46)}
+#zones{top:calc(50% - var(--w)*.3);height:calc(var(--w)*.6)}
+#zones span{font-size:clamp(10px,2vw,14px);padding:.4em}
+#zones a:nth-child(2) span{margin-top:-10vw}
+.sticker{font-size:clamp(8px,2vw,13px);bottom:max(4%,50% - 56vw)}
+body[data-page=home] .sound{bottom:max(4%,50% - 59vw);background:var(--paper);padding:0 8px}}
+/* Interior scale */
+header{height:59px}nav a{font-size:clamp(17px,1.72vw,27px)}
+#back{font-size:22px}
+#music,#film{padding-top:59px}
+.intro{min-height:0;padding-block:3.5vw 3.8vw;grid-template-columns:54% 46%}
+.intro h1{font-size:min(10.1vw,164px);margin:1.3vw 0 .6vw -.045em}
+.intro p{font-size:min(4.2vw,72px)}
+.fact{font-size:clamp(19px,1.78vw,31px);margin-top:2.1vw;line-height:1.23}
+.recordBox{width:88%;max-width:680px;justify-self:center}
+.recordBox .meta{margin-top:3vw}
+.highlights{display:flex;gap:3vw;margin-top:2.1vw;border-top:1px solid #0004;padding-top:1.2vw;width:90%}
+.highlights a{display:flex;align-items:center;gap:12px;letter-spacing:-.04em;font-size:clamp(17px,1.4vw,24px)}
+.highlights a:hover{text-decoration:underline}
+.highlights img{width:clamp(40px,3.5vw,60px);aspect-ratio:1;object-fit:cover}
+.highlights small{display:block;font:bold 12px monospace;letter-spacing:0;margin-bottom:3px}
+.artist{padding-block:3vw;grid-template-columns:32% 1fr}
+.artist h2{font-size:8vw;margin:1.1vw 0}
+h2{font-size:clamp(44px,5vw,100px)}
+.listrow{grid-template-columns:5% 50px 1fr 24% 10%;padding:7px 1%}
+.listrow strong{font-size:clamp(17px,1.55vw,28px)}
+.listrow img{width:44px;height:44px}
+#film section{padding-top:2vw}
+#film h1{font-size:clamp(46px,5.2vw,94px);line-height:1.04}
+#film h1 br{display:none}
+.chartHeader{margin-bottom:22px}
+.wall{margin-top:23px;gap:1.7vw 1vw}
+.poster.line{padding:6px 0;gap:14px}
+.line figure{width:37px}
+.line span{font-size:clamp(18px,1.86vw,32px)}
+.poster span{font-size:clamp(15px,1.11vw,22px)}
+.poster.line span{font-size:clamp(18px,1.86vw,32px)}
+@media(min-width:1100px){.wall:has(.poster:nth-child(3)){grid-template-columns:repeat(6,1fr)}}
+@media(max-width:760px){
+nav a{font-size:4vw}#back{font-size:18px}
+.intro{grid-template-columns:1fr;padding-block:26px 32px;gap:26px}
+.intro h1{font-size:19vw;margin-top:14px}.intro p{font-size:8vw}
+.fact{font-size:18px;margin-top:15px}.highlights{width:100%;margin-top:18px;padding-top:13px;gap:6vw}
+.highlights a{gap:7px}.highlights small{font-size:11px}
+.recordBox{width:min(85%,350px)}.recordBox .meta{margin-top:24px}
+.artist{grid-template-columns:1fr;padding-block:30px}.artist h2{font-size:15vw;margin:15px 0}
+.listrow{grid-template-columns:7% 42px 1fr 13%}
+.listrow img{width:39px;height:39px}
+#film section{padding-top:25px}#film h1 br{display:block}
+.wall{gap:20px 10px}.line figure{width:33px;flex:none}.poster.line span{font-size:17px}
+}
+#zones a:not(:nth-child(2)) span{margin-top:28svh}#zones a:nth-child(2) span{margin-top:0}.full #zones a:not(:nth-child(2)) span{margin-top:12svh}@media(max-aspect-ratio:1/1){#zones a:not(:nth-child(2)) span{margin-top:18vw}#zones a:nth-child(2) span{margin-top:-10vw}}
+</style><link rel="stylesheet" href="edition.css">
+<body data-page="home">
+<header><a id="back" href="#home" aria-label="Back to cover">2026</a><nav><a href="#music">MUSIC</a><a href="#fashion">FASHION</a><a href="#film">FILM</a></nav><button class="sound" aria-label="Play original soundtrack" aria-pressed="false"><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Sound off</span></button></header>
+<audio src="club.mp3" preload="metadata" loop></audio>
+<main id="start"><div id="home"><div id="shot" role="img" aria-label="Music, Fashion, Film cover photograph by Aidan Zamiri"></div>
+<div class="rail left" aria-hidden="true">52,385 MINUTES &nbsp; / &nbsp; 2,188 SONGS</div><div class="rail right" aria-hidden="true">25 TITLES &nbsp; / &nbsp; 28 VIEWINGS</div>
+<div id="zones"><a href="#music" aria-label="Music"><span>52,385 MINUTES</span></a><a href="#fashion" aria-label="Fashion"><span>0 LOOKS</span></a><a href="#film" aria-label="Film"><span>28 VIEWINGS</span></a></div>
+<button id="fit" aria-pressed="false"><svg width="15" height="15" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6" fill="none"><path d="M1 6V1H6M10 1H15V6M15 10V15H10M6 15H1V10"/></svg><span>FULL COVER</span></button>
+<button class="sticker" aria-label="Flip the sleeve" title="Flip the sleeve"><strong>2026</strong><small>MY YEAR IN REVIEW</small><div class="barcode"></div></button>
+<div id="sleeve" hidden><div class="meta"><span>2026 / Personal pressing</span><button id="turn">FLIP BACK ×</button></div>
+<div><h2>All feelings reserved.</h2><div class="sides">
+<div><div class="caps">Side A &nbsp; / &nbsp; Music</div><a href="#music"><small>01</small>360</a><a href="#music"><small>02</small>party 4 u</a><a href="#music"><small>03</small>Wall of Sound</a><a href="#music"><small>04</small>Seeing Things</a></div>
+<div><div class="caps">Side B &nbsp; / &nbsp; Film</div><a href="#film"><small>01</small>The Twilight Saga</a><a href="#film" data-jump=".ritual"><small>02</small>Me Before You</a><a href="#film" data-jump=".scenes"><small>03</small>Scenes I kept</a><a href="#film" data-jump="#archive"><small>04</small>The full list</a></div></div></div>
+<div class="meta"><span>Written, directed and experienced by me.</span><span>℗ 2026</span></div></div><button id="roll">YEAR IN REVIEW <i>↓</i></button></div><section class="credits"><div><small>A year in music and film</small>2026</div><div><small>Starring</small>Charli xcx<br>Taylor Swift<br>Lorde</div><div><small>Song of the year</small>360</div><div><small>Album of the year &amp; most rewatched</small>Wuthering Heights</div><div><small>Favourite saga</small>Twilight</div><div><small>Annual tradition</small>Me Before You</div><div><small>Costume design</small>None.</div><div><small>Directed by</small>Me.</div><div><small>Special thanks to</small>Everyone I never met<br>but somehow felt close to.</div><div>All feelings reserved.</div><a class="caps" href="#home">See you in 2027</a></section></main>
+<main hidden id="fashion"><span><button id="none">None</button></span></main>
+<main hidden id="music">
+<section class="intro"><div><div class="caps">NetEase Cloud Music / 2026</div><h1>52,385</h1><p>minutes of music.</p><div class="fact">2,188 songs. 1,206 artists.<br>68 genres. Top 1% of listeners.</div><div class="highlights"><a href="#artist"><img src="artist.webp" alt=""><div><small>TOP ARTIST</small>Charli xcx</div></a><a href="#songs"><img src="p27.webp" alt=""><div><small>TOP SONG</small>360 · 373 plays</div></a></div></div>
+<div class="recordBox"><button class="record" aria-label="Toggle the original site soundtrack"><img src="p26.webp" alt="Wuthering Heights cover"></button><div class="meta"><span>Album of the year</span><span>Wuthering Heights</span></div></div></section>
+<section class="artist"><div class="live"><img src="2_2.webp" alt="Charli xcx on stage"><div><div class="caps">Artist of the year</div><h2>unfortunately,<br>it’s <b>charli again.</b></h2><div class="caps">I think we get it.</div></div></div>
+<div class="calendar"><p class="fact">My top artist for eight months.<br>Five of my top ten songs.</p><div><div class="months"></div><div class="legend"><span>Charli xcx</span><span>Taylor Swift</span><span>Lorde</span></div></div></div></section>
+<section id="lyrics" aria-label="Lines I kept">
+<div class="verse"><span class="caps">360 &nbsp; / &nbsp; 373 plays</span><p>Put the camera flash on<br><i>So stylish</i></p></div>
+<div class="verse" hidden><span class="caps">Wall of Sound &nbsp; / &nbsp; 185 plays</span><p>Talking myself backwards<br>Away from my desires</p></div>
+<div class="verse" hidden><span class="caps">Seeing Things &nbsp; / &nbsp; 179 plays</span><p>I think I’m seeing things<br>that are not there</p></div>
+<nav class="tabs" id="words" style="width:auto;justify-content:start"><button>360</button><button>Wall of Sound</button><button>Seeing Things</button></nav></section>
+<section><div class="chartHeader"><h2>My top ten</h2><div class="tabs" id="ranks"><button class="active">Songs</button><button>Albums</button><button>Collection</button></div></div><div class="meta" style="margin-bottom:12px"><span id="rankLabel">Annual ranking</span><span>Plays</span></div><div id="charts"></div><div id="shelf" hidden><div id="crates"></div><p id="albumInfo" aria-live="polite"></p></div></section>
+<div class="season"><div><span class="caps">Spring</span><strong>Wasted (Nightcore) [Bass Boosted]</strong>murkish, Huken, harmony haven</div><div><span class="caps">Summer</span><strong>360</strong>Charli xcx</div><div><span class="caps">Autumn</span><strong>360</strong>Charli xcx</div><div><span class="caps">Winter</span><strong>Birds of a Feather</strong>Billie Eilish</div></div>
+<section class="feature"><div class="pair"><img src="p26.webp" alt="Wuthering Heights album"><img src="p8.webp" alt="Wuthering Heights film"></div><div><div class="caps">On record and on screen</div><h2>Wuthering<br>Heights</h2><p>1,378 plays. 3,872 minutes.<br>Three viewings.</p></div></section>
+<section id="oblivion"><div><strong style="display:block">OBLIVION<br>IS FREEDOM</strong><a class="jump caps" style="display:inline-block;margin-top:42px" href="#film">Continue to film</a></div></section>
+<footer><a href="#home">Back to cover</a><span>Cover photo by Aidan Zamiri</span><span>Original instrumental · 01:00</span></footer></main>
+<main id="film" hidden>
+<section class="hero"><div class="meta"><span>My favourite saga of 2026</span><button class="jump" data-to="#archive">All 25 titles</button></div><div><h2>Twilight</h2><p>Five films. One very long stay in Forks.</p></div></section><div id="saga"></div>
+<section class="ritual"><img loading="lazy" src="1_1.webp" alt="Lou and Will on the dance floor"><div><div class="caps">My all-time favourite</div><h2>Me Before You</h2><p>Once a year, every year.</p><button id="letter" aria-label="Open the letter"><small>OPEN ME</small></button></div></section>
+<section class="scenes"><div class="meta"><span>Scenes I kept</span><div class="tabs"><button id="earlier">Prev</button><span id="frame"></span><button id="later">Next</button></div></div><img id="scene" alt=""><p id="thought"></p></section>
+<section class="break"><button id="joke" aria-expanded="false">anyway.</button><div id="bananas" hidden>I also watched three Despicable Me films.<div class="trio"><img loading="lazy" src="p17.webp" alt="Despicable Me"><img loading="lazy" src="p18.webp" alt="Despicable Me 2"><img loading="lazy" src="p19.webp" alt="Despicable Me 3"></div></div></section>
+<section id="archive"><div class="chartHeader"><h1>25 titles. <br>28 viewings.</h1><div class="tabs" id="modes"><button class="active">Posters</button><button>Index</button><button>Rewatched</button></div></div><div class="wall"></div></section><footer><a href="#home">Back to cover</a><a href="#home" id="toRoll">Year credits ↘</a></footer></main>
+<dialog><div class="meta"><span id="watched"></span><button id="close">Close ×</button></div><img alt=""><h2></h2><div class="meta"><button id="prev">Previous</button><span id="counter"></span><button id="next">Next</button></div></dialog>
+<dialog id="note" aria-label="A letter for next year"><form method="dialog"><div class="meta"><span>To me, next year</span><button>Close ×</button></div><p>I know how it ends.<br>I cry anyway.</p><div class="meta"><span>Me Before You</span><button>Seal it for next year</button></div></form></dialog>
+<script>
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),pad=n=>String(n).padStart(2,'0'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const audio=$('audio'),sound=$('.sound');audio.volume=.48;
+function toggleSound(){if(audio.paused)audio.play().catch(()=>sound.querySelector('span').textContent='Retry sound');else audio.pause()}
+sound.onclick=$('.record').onclick=toggleSound;
+audio.onplay=audio.onpause=()=>{let on=!audio.paused;sound.classList.toggle('playing',on);sound.setAttribute('aria-pressed',on);sound.setAttribute('aria-label',(on?'Pause':'Play')+' original soundtrack');sound.querySelector('span').textContent=on?'Sound on':'Sound off'};
+const records=[['Wuthering Heights','Charli xcx',1378],['BRAT','Charli xcx',611],['Melodrama','Lorde',404],['folklore (deluxe version)','Taylor Swift',364],["how i'm feeling now",'Charli xcx',316],['evermore (deluxe version)','Taylor Swift',304],['Virgin','Lorde',263],['Norman Fucking Rockwell!','Lana Del Rey',260],['The Secret of Us','Gracie Abrams',241],['The Rise and Fall of a Midwest Princess','Chappell Roan',206]];
+const tracks=[['360','Charli xcx',373,27],['party 4 u','Charli xcx',256,30],['Wall of Sound','Charli xcx',185,26],['Seeing Things','Charli xcx',179,26],["I Love You, I'm Sorry",'Gracie Abrams',176,34],["Don't Hold Me",'Sandro Cavazza',174,36],['Nasty','Tinashe',165,37],['Funny Mouth','Charli xcx',163,26],['champagne problems','Taylor Swift',156,31],['Heat Waves','Glass Animals',152,38]];
+const films='Heated Rivalry|Fifty Shades of Grey|Fifty Shades Darker|Fifty Shades Freed|Me Before You|Mr. & Mrs. Smith|Love & Other Drugs|Wuthering Heights|Hear Me|The Shape of Water|Saltburn|The Housemaid|Call Me by Your Name|The Celluloid Closet|Backrooms|Obsession|Despicable Me|Despicable Me 2|Despicable Me 3|Embers|Twilight|The Twilight Saga: New Moon|The Twilight Saga: Eclipse|The Twilight Saga: Breaking Dawn – Part 1|The Twilight Saga: Breaking Dawn – Part 2'.split('|');
+$('.months').innerHTML='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ').map((m,i)=>{let c='ttcctclccccc'[i],name={t:'Taylor Swift',l:'Lorde',c:'Charli xcx'}[c];return '<div class="'+c+'" aria-label="'+m+' '+name+'" title="'+name+'">'+m+'</div>'}).join('');
+function unfold(nodes){if(reduce)return;nodes.forEach((v,i)=>v.animate([{opacity:0,transform:'translateY(30px)'},{opacity:1,transform:'none'}],{duration:590,delay:Math.min(i,8)*38,easing:'cubic-bezier(.22,.8,.26,1)',fill:'backwards'}))}
+function tabs(sel,draw){let btns=all(sel+' button');btns.forEach((b,i)=>b.onclick=()=>{btns.forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b)});draw(i)});btns[0].click()}
+tabs('#ranks',i=>{$('#shelf').hidden=i!==2;$('#charts').hidden=$('#rankLabel').parentElement.hidden=i===2;if(i===2)return;$('#rankLabel').textContent=i?'Ranked by days played':'Annual ranking';$('#charts').innerHTML=(i?records:tracks).map(([title,artist,count,id],j)=>'<div class="listrow"><span class="index">'+pad(j+1)+'</span><img alt="" loading="lazy" src="p'+(id||26+j)+'.webp"><strong>'+title+'</strong><small>'+artist+'</small><span>'+count.toLocaleString('en-US')+'</span></div>').join('');unfold(all('.listrow'))});
+const count=n=>n===8?3:n===10?2:1,box=$('dialog');let ids=[],current=0;
+function show(i){current=(i+ids.length)%ids.length;let n=ids[current];$('dialog img').src='p'+n+'.webp';$('dialog h2').textContent=films[n-1];$('#watched').textContent=count(n)===1?'Watched once':'Watched '+count(n)+' times';$('#counter').textContent=pad(current+1)+' / '+pad(ids.length);if(!box.open)box.showModal();unfold([$('dialog img'),$('dialog h2')])}
+$('#close').onclick=()=>box.close();$('#prev').onclick=()=>show(current-1);$('#next').onclick=()=>show(current+1);box.onkeydown=e=>{if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1)};box.onclick=e=>{if(e.target===box&&!(e.clientX>=box.offsetLeft&&e.clientX<=box.offsetLeft+box.offsetWidth&&e.clientY>=box.offsetTop&&e.clientY<=box.offsetTop+box.offsetHeight))box.close()};
+tabs('#modes',i=>{ids=films.map((_,j)=>j+1);if(i===0)ids=[8,10,...ids.filter(n=>count(n)===1)];if(i===2)ids=[8,10];$('.wall').innerHTML=ids.map(n=>'<button class="poster '+(i===1?'line':'')+'"><figure><img loading="lazy" alt="" src="p'+n+'.webp">'+(count(n)>1?'<b>×'+count(n)+'</b>':'')+'</figure><span>'+films[n-1]+'</span>'+(i===1?'<em>×'+count(n)+'</em>':'')+'</button>').join('');let items=all('.poster');items.forEach((x,j)=>x.onclick=()=>show(j));unfold(items)});
+let active=$('#start'),motion;
+function route(){
+let key=location.hash.slice(1);if(!['home','film','music','fashion'].includes(key))key='home';
+let pane=key==='home'?$('#start'):$('#'+key);if(pane===active)return;$('header').inert=false;for(const el of $('#home').children)el.inert=false;document.body.classList.remove('reverse');$('#sleeve').hidden=true;$('#note').close();
+all(".hot").forEach(v=>v.classList.remove("hot"));box.close();motion?.cancel();let old=active;active=pane;old.hidden=true;pane.hidden=false;pane.scrollTop=0;document.body.dataset.page=key;
+all('nav a').forEach(a=>a.hash==='#'+key?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+if(!reduce){motion=pane.animate([{opacity:.3,transform:'translateY(4vh) scale(.975)'},{opacity:1,transform:'none'}],{duration:650,easing:'cubic-bezier(.18,.86,.18,1)'});unfold(all('#'+key+' h1,#'+key+' .recordBox,#'+key+' .poster,#'+key+' > span'))}
+}
+const navLinks=all('nav a'),zones=all('#zones a');
+zones.forEach((area,i)=>{for(const [src,dest] of [[area,navLinks[i]],[navLinks[i],area]]){
+ src.onpointerenter=e=>{if(e.pointerType==='mouse')dest.classList.add('hot')};
+ src.onpointerleave=()=>dest.classList.remove('hot');
+}});
+$('#fit').onclick=()=>{const full=document.body.classList.toggle('full');$('#fit span').textContent=full?'WIDE COVER':'FULL COVER';$('#fit').setAttribute('aria-pressed',full)};
+all('.highlights a').forEach((a,i)=>a.onclick=e=>{e.preventDefault();if(i)$('#ranks button').click();$('#music').scrollTo({top:$(i?'#charts':'.artist').offsetTop-(i?175:59),behavior:reduce?'instant':'smooth'})});
+onhashchange=route;route();
+if(!reduce){
+ for(const page of [$('#start'),$('#music'),$('#film')]){
+ let target=0,raf=0,last=0;
+ function glide(time){
+ const step=Math.max(1,Math.min(48,time-last));last=time;
+ const diff=target-page.scrollTop;
+ if(page.hidden||Math.abs(diff)<1.5){page.scrollTop=page.hidden?0:target;raf=0;return}
+ page.scrollTop+=Math.sign(diff)*Math.max(1,Math.abs(diff)*(1-Math.exp(-step/98)));
+ raf=requestAnimationFrame(glide)
+ }
+ page.addEventListener('wheel',e=>{
+ if(document.body.classList.contains("reverse")||e.ctrlKey||e.deltaMode||Math.abs(e.deltaX)>Math.abs(e.deltaY)||box.open||$("#note").open)return;
+ e.preventDefault();
+ if(!raf){target=page.scrollTop;last=performance.now();raf=requestAnimationFrame(glide)}
+ target=Math.min(page.scrollHeight-page.clientHeight,Math.max(0,target+e.deltaY))
+ },{passive:false});
+ const stop=()=>{cancelAnimationFrame(raf);raf=0};
+ page.addEventListener('pointerdown',stop);window.addEventListener('keydown',stop);window.addEventListener('hashchange',stop)
+ }
+}
+if(!reduce){const obs=new IntersectionObserver(items=>items.forEach(e=>{if(e.isIntersecting){unfold([...e.target.children]);obs.unobserve(e.target)}}),{threshold:.1});all('.season,.feature').forEach(v=>obs.observe(v));
+}
+</script><script src="edition.js"></script></body></html>
